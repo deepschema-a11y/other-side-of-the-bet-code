@@ -1,0 +1,13 @@
+# rules.yaml
+year_max_loss: 600
+monthly_deposit: 100
+cap_per_market: 20
+cap_per_theme: 60
+stop_day: 30
+stop_month: 100
+stop_drawdown: 0.20
+hours: ["19:00", "21:00"]
+banned: ["my home team", "races I care about", "my employer"]
+note_needs: ["rule_sentence", "my_estimate", "why_they_sell", "exit"]
+review_day: "Sunday"
+second_reader: "name here"
